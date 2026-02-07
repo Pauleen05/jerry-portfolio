@@ -1,0 +1,60 @@
+/*
+    Syntax for CSS
+    selector {
+        property: value;
+    }
+*/
+/*universal selector*/
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    background-color: #127ACC;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25' viewBox='0 0 100 60'%3E%3Cg %3E%3Crect fill='%23127ACC' width='11' height='11'/%3E%3Crect fill='%23007dcd' x='10' width='11' height='11'/%3E%3Crect fill='%230080cf' y='10' width='11' height='11'/%3E%3Crect fill='%230083d0' x='20' width='11' height='11'/%3E%3Crect fill='%230086d1' x='10' y='10' width='11' height='11'/%3E%3Crect fill='%230089d1' y='20' width='11' height='11'/%3E%3Crect fill='%23008cd2' x='30' width='11' height='11'/%3E%3Crect fill='%23008ed2' x='20' y='10' width='11' height='11'/%3E%3Crect fill='%230091d2' x='10' y='20' width='11' height='11'/%3E%3Crect fill='%230094d2' y='30' width='11' height='11'/%3E%3Crect fill='%230096d2' x='40' width='11' height='11'/%3E%3Crect fill='%230099d2' x='30' y='10' width='11' height='11'/%3E%3Crect fill='%23009cd1' x='20' y='20' width='11' height='11'/%3E%3Crect fill='%23009ed1' x='10' y='30' width='11' height='11'/%3E%3Crect fill='%2300a0d0' y='40' width='11' height='11'/%3E%3Crect fill='%2300a3cf' x='50' width='11' height='11'/%3E%3Crect fill='%2300a5ce' x='40' y='10' width='11' height='11'/%3E%3Crect fill='%2300a8cd' x='30' y='20' width='11' height='11'/%3E%3Crect fill='%2300aacc' x='20' y='30' width='11' height='11'/%3E%3Crect fill='%2300acca' x='10' y='40' width='11' height='11'/%3E%3Crect fill='%2300aec9' y='50' width='11' height='11'/%3E%3Crect fill='%2300b1c8' x='60' width='11' height='11'/%3E%3Crect fill='%2300b3c6' x='50' y='10' width='11' height='11'/%3E%3Crect fill='%2300b5c5' x='40' y='20' width='11' height='11'/%3E%3Crect fill='%2300b7c3' x='30' y='30' width='11' height='11'/%3E%3Crect fill='%2300b9c2' x='20' y='40' width='11' height='11'/%3E%3Crect fill='%2300bbc0' x='10' y='50' width='11' height='11'/%3E%3Crect fill='%2313bdbf' x='70' width='11' height='11'/%3E%3Crect fill='%2325bfbd' x='60' y='10' width='11' height='11'/%3E%3Crect fill='%2332c1bc' x='50' y='20' width='11' height='11'/%3E%3Crect fill='%233cc3ba' x='40' y='30' width='11' height='11'/%3E%3Crect fill='%2346c5b9' x='30' y='40' width='11' height='11'/%3E%3Crect fill='%234ec6b7' x='20' y='50' width='11' height='11'/%3E%3Crect fill='%2356c8b6' x='80' width='11' height='11'/%3E%3Crect fill='%235ecab5' x='70' y='10' width='11' height='11'/%3E%3Crect fill='%2365ccb4' x='60' y='20' width='11' height='11'/%3E%3Crect fill='%236ccdb3' x='50' y='30' width='11' height='11'/%3E%3Crect fill='%2373cfb1' x='40' y='40' width='11' height='11'/%3E%3Crect fill='%2379d1b1' x='30' y='50' width='11' height='11'/%3E%3Crect fill='%2380d2b0' x='90' width='11' height='11'/%3E%3Crect fill='%2386d4af' x='80' y='10' width='11' height='11'/%3E%3Crect fill='%238cd5ae' x='70' y='20' width='11' height='11'/%3E%3Crect fill='%2392d7ae' x='60' y='30' width='11' height='11'/%3E%3Crect fill='%2398d8ad' x='50' y='40' width='11' height='11'/%3E%3Crect fill='%239edaad' x='40' y='50' width='11' height='11'/%3E%3Crect fill='%23a4dbad' x='90' y='10' width='11' height='11'/%3E%3Crect fill='%23aaddad' x='80' y='20' width='11' height='11'/%3E%3Crect fill='%23b0dead' x='70' y='30' width='11' height='11'/%3E%3Crect fill='%23b5dfae' x='60' y='40' width='11' height='11'/%3E%3Crect fill='%23bbe1ae' x='50' y='50' width='11' height='11'/%3E%3Crect fill='%23c0e2af' x='90' y='20' width='11' height='11'/%3E%3Crect fill='%23c6e4af' x='80' y='30' width='11' height='11'/%3E%3Crect fill='%23cbe5b0' x='70' y='40' width='11' height='11'/%3E%3Crect fill='%23d0e6b1' x='60' y='50' width='11' height='11'/%3E%3Crect fill='%23d5e7b3' x='90' y='30' width='11' height='11'/%3E%3Crect fill='%23dae9b4' x='80' y='40' width='11' height='11'/%3E%3Crect fill='%23dfeab6' x='70' y='50' width='11' height='11'/%3E%3Crect fill='%23e4ebb7' x='90' y='40' width='11' height='11'/%3E%3Crect fill='%23e9edb9' x='80' y='50' width='11' height='11'/%3E%3Crect fill='%23EEB' x='90' y='50' width='11' height='11'/%3E%3C/g%3E%3C/svg%3E");
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+h1, p {
+    font-family: "montserrat", sans-serif;
+}
+
+/* id selector */
+#profile {
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+}
+
+footer {
+    background-color: black;
+    display: flex;
+    /*center your elements horizontally*/
+    justify-content: center;
+    /*center your elements vertically*/
+    align-items: center;
+    /*spce between your element and its border*/
+    padding: 10px;
+    
+}
+
+/*class sector*/
+.fa-cat, .fa-facebook, .fa-x-twitter, .fa-instagram, .fa-tiktok, .fa-youtube {
+    font-size: 25px;
+    color: white;
+    margin: 0 10px 0 10px;
+}
+
+.fa-cat:hover, .fa-facebook:hover, .fa-x-twitter:hover, .fa-instagram:hover, .fa-tiktok:hover, .fa-youtube:hover {
+    color: skyblue;
+}
+
+#landing {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
